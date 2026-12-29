@@ -21,7 +21,7 @@ Lesson 24 is the exception: its tests pass from the start, because writing them 
 
 ### Part 1 · Fundamentals
 
-- [ ] 01 [Swift basics](lessons/01-swift-basics/README.md) `tests`
+- [x] 01 [Swift basics](lessons/01-swift-basics/README.md) `tests`
 - [ ] 02 [Objective-C and Swift interop](lessons/02-objective-c/README.md) `tests`
 - [ ] 03 [OOP, protocols and functional style](lessons/03-oop-and-functional/README.md) `tests`
 - [ ] 04 [Memory management](lessons/04-memory-management/README.md) `tests`
